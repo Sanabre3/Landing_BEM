@@ -1,0 +1,17 @@
+// Paleta NIOH 2 — tema samurai / Yokai
+$ink:        #0a0405; // fundo profundo
+$ink-2:      #140507; // fundo alternado
+$blood:      #e63946; // carmesim (destaque de ação)
+$blood-deep: #8a1f16;
+$gold:       #d4af37; // dourado (luxo / edições)
+$gold-soft:  #f7e7ad;
+$mist:       #e9e3da; // texto claro sobre fundo escuro
+$mist-dim:   rgba(#e9e3da, .72);
+$paper:      #f4f1ea; // seções claras
+
+// Breakpoints (mesma referência do projeto base)
+$bp-mobile:  640px;
+$bp-tablet:  1024px;
+
+// Sombra padrão
+$shadow: 0 12px 40px rgba(#000, .45);

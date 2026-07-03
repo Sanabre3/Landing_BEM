@@ -1,0 +1,89 @@
+@use 'variables' as *;
+
+.editions {
+    padding: 80px 0 40px;
+    background: $paper;
+    color: $ink;
+
+    &__heading {
+        text-align: center;
+        margin-bottom: 24px;
+
+        h2 { font-size: 30px; font-weight: 800; }
+        p  { margin-top: 8px; color: rgba($ink, .6); }
+    }
+}
+
+.edition {
+    padding: 48px 0;
+
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 56px;
+    }
+
+    &--reverse .container { flex-direction: row-reverse; }
+
+    &__art {
+        width: 400px;
+        flex-shrink: 0;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background: $ink;
+        border: 1px solid rgba($ink, .12);
+        border-radius: .8rem;
+        box-shadow: $shadow;
+    }
+
+    &__body {
+        flex: 1;
+
+        .tag {
+            display: inline-block;
+            margin-bottom: 12px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            background: rgba($blood, .12);
+            color: $blood-deep;
+        }
+
+        h3 { font-size: 26px; font-weight: 800; margin-bottom: 12px; }
+        p  { color: rgba($ink, .7); line-height: 1.7; margin-bottom: 20px; }
+    }
+
+    &__price {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        margin-bottom: 20px;
+
+        .from { color: rgba($ink, .45); text-decoration: line-through; font-size: 16px; }
+        .now  { font-size: 30px; font-weight: 800; color: $blood-deep; }
+        .off  {
+            padding: 3px 10px;
+            border-radius: .4rem;
+            background: $blood;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+        }
+    }
+
+    &:not(:last-child) { border-bottom: 1px solid rgba($ink, .08); }
+
+    @media (max-width: $bp-mobile) {
+        padding: 32px 0;
+
+        .container,
+        &--reverse .container { flex-direction: column; gap: 24px; text-align: center; }
+
+        &__art  { width: 100%; max-width: 340px; }
+        &__body h3 { font-size: 22px; }
+        &__price { justify-content: center; flex-wrap: wrap; }
+    }
+}

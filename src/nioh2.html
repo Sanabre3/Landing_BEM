@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIOH 2 — Especial de Aniversário 30/10 | Desconto por tempo limitado</title>
+    <meta name="description" content="Especial de aniversário: NIOH 2 com desconto e cupom exclusivo. A oferta expira em 30/10/2026 — resgate antes que a lua carmesim se ponha.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/nioh2.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <!-- ===================== HERO / EVENTO ===================== -->
+    <header class="hero">
+        <div class="container">
+            <img class="hero__logo" src="./images/nioh2/logo-official.jpg" alt="NIOH 2">
+
+            <div class="hero__card" data-aos="zoom-in">
+                <span class="hero__badge">Especial de Aniversário &middot; 30/10</span>
+
+                <h1 class="hero__title">
+                    Comemore com a gente:<br>
+                    <em>NIOH 2</em> com desconto de mestre
+                </h1>
+                <p class="hero__subtitle">
+                    Encare os Yokai da era Sengoku pagando menos. Oferta-relâmpago que
+                    se encerra quando a lua carmesim se puser.
+                </p>
+
+                <span class="hero__countdown-label">O cupom expira em</span>
+                <div class="hero__countdown" id="contador">
+                    <div class="unit"><b id="dias">--</b><span>Dias</span></div>
+                    <div class="unit"><b id="horas">--</b><span>Horas</span></div>
+                    <div class="unit"><b id="minutos">--</b><span>Min</span></div>
+                    <div class="unit"><b id="segundos">--</b><span>Seg</span></div>
+                </div>
+
+                <button class="hero__coupon" id="copiar-cupom" data-label="Clique para copiar">
+                    <code>ANIVER30</code>
+                    <span class="hero__coupon-action">Clique para copiar</span>
+                </button>
+
+                <div>
+                    <a class="button button--primary" href="#ofertas">Resgatar 30% OFF</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="features">
+        <div class="container">
+            <div class="features__heading" data-aos="fade-up">
+                <h2>Por que <span>encarar</span> NIOH 2?</h2>
+                <p>Um souls-like samurai brutal, elogiado pela crítica e viciante do início ao fim.</p>
+            </div>
+
+            <div class="features__grid">
+                <article class="features__card" data-aos="fade-up" data-aos-delay="0">
+                    <img src="./images/nioh2/icon-katana.svg" alt="Ícone de katana">
+                    <h3>Combate implacável</h3>
+                    <p>Alterne três posturas de luta, domine armas lendárias e execute
+                       golpes cinematográficos contra chefes colossais.</p>
+                </article>
+
+                <article class="features__card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="./images/nioh2/icon-yokai.svg" alt="Ícone de máscara Yokai">
+                    <h3>Poderes Yokai</h3>
+                    <p>Absorva a alma dos demônios e transforme-se para virar batalhas
+                       impossíveis a seu favor.</p>
+                </article>
+
+                <article class="features__card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./images/nioh2/icon-coop.svg" alt="Ícone de cooperativo">
+                    <h3>Cooperativo online</h3>
+                    <p>Convoque aliados para o modo Expedição e enfrente as missões mais
+                       difíceis lado a lado.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EDIÇÕES / OFERTAS ===================== -->
+    <section class="editions" id="ofertas">
+        <div class="container">
+            <div class="editions__heading" data-aos="fade-up">
+                <h2>Escolha sua edição</h2>
+                <p>Todos os preços já com o desconto de aniversário aplicado. Use <strong>ANIVER30</strong> no carrinho.</p>
+            </div>
+        </div>
+
+        <article class="edition">
+            <div class="container" data-aos="fade-right">
+                <img class="edition__art" src="./images/nioh2/logo-official.jpg" alt="Capa da Edição Padrão de NIOH 2">
+                <div class="edition__body">
+                    <span class="tag">Mais popular</span>
+                    <h3>Edição Padrão</h3>
+                    <p>O jogo completo, do prólogo ao ato final. Ideal para quem quer
+                       provar a lâmina do NIOH 2 pela primeira vez.</p>
+                    <div class="edition__price">
+                        <span class="from">R$ 249,90</span>
+                        <span class="now">R$ 124,90</span>
+                        <span class="off">-50%</span>
+                    </div>
+                    <a class="button button--gold" href="#ofertas">Comprar agora</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="edition edition--reverse">
+            <div class="container" data-aos="fade-left">
+                <img class="edition__art" src="./images/nioh2/edition-deluxe.jpg" alt="Chefe Yokai de NIOH 2 — Edição Digital Deluxe">
+                <div class="edition__body">
+                    <span class="tag">Melhor custo-benefício</span>
+                    <h3>Edição Digital Deluxe</h3>
+                    <p>Jogo-base + Season Pass com as três expansões de história, além de
+                       armaduras e itens exclusivos para começar mais forte.</p>
+                    <div class="edition__price">
+                        <span class="from">R$ 349,90</span>
+                        <span class="now">R$ 139,90</span>
+                        <span class="off">-60%</span>
+                    </div>
+                    <a class="button button--gold" href="#ofertas">Comprar agora</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="edition">
+            <div class="container" data-aos="fade-right">
+                <img class="edition__art" src="./images/nioh2/edition-complete.jpg" alt="Key art da The Complete Edition de NIOH 2">
+                <div class="edition__body">
+                    <span class="tag">Experiência definitiva</span>
+                    <h3>The Complete Edition</h3>
+                    <p>Absolutamente tudo: o jogo, as três DLCs (The Tengu's Disciple,
+                       Darkness in the Capital e The First Samurai) e todos os extras.</p>
+                    <div class="edition__price">
+                        <span class="from">R$ 399,90</span>
+                        <span class="now">R$ 119,90</span>
+                        <span class="off">-70%</span>
+                    </div>
+                    <a class="button button--gold" href="#ofertas">Comprar agora</a>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- ===================== CHAMADA FINAL ===================== -->
+    <section class="offer">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="offer__title">A honra não espera. <em>Nem o desconto.</em></h2>
+            <p class="offer__text">
+                Nossa comemoração de aniversário do dia <strong>30/10</strong> termina junto com o
+                relógio lá em cima. Garanta seu NIOH 2 antes que o portal torii se feche.
+            </p>
+            <a class="button button--primary" href="#ofertas">Quero meu desconto de aniversário</a>
+            <p class="offer__note">Cupom <strong>ANIVER30</strong> &middot; válido até 30/10/2026 às 23h59.</p>
+        </div>
+    </section>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div>
+                <p>&copy; 2026 &mdash; Landing de estudo. Comemoração de aniversário 30/10.</p>
+                <p class="footer__legal">
+                    Exercício acadêmico. NIOH&trade; 2 é marca da Koei Tecmo / Team Ninja;
+                    esta página não é oficial e não tem fins comerciais.
+                </p>
+            </div>
+            <ul class="footer__social">
+                <li>
+                    <a href="#" aria-label="PlayStation">
+                        <img src="./images/nioh2/icon-playstation.svg" alt="PlayStation">
+                    </a>
+                </li>
+                <li>
+                    <a href="#" aria-label="Steam">
+                        <img src="./images/nioh2/icon-steam.svg" alt="Steam">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="scripts/nioh2.js"></script>
+</body>
+</html>

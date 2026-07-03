@@ -1,0 +1,186 @@
+@use 'variables' as *;
+
+.hero {
+    position: relative;
+    padding: 72px 0 96px;
+    background: url(../images/nioh2/hero.jpg) center / cover no-repeat;
+    color: $mist;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba($ink, .55) 0%, rgba($ink, .82) 100%);
+    }
+
+    // Sem z-index (que isolaria o grupo de composição): o container já pinta
+    // acima do ::before por vir depois no DOM, e assim o mix-blend-mode do
+    // logo consegue "enxergar" o fundo para derrubar o preto.
+    .container {
+        position: relative;
+    }
+
+    &__logo {
+        display: block;
+        height: 150px;
+        margin: 0 auto 24px;
+        // A arte oficial vem sobre fundo preto sólido; "screen" derruba o
+        // preto e mantém só o logo brilhante sobre o cenário.
+        mix-blend-mode: screen;
+        filter: drop-shadow(0 8px 22px rgba(#000, .55));
+    }
+
+    &__badge {
+        display: inline-block;
+        padding: 8px 20px;
+        border-radius: 999px;
+        background: $blood;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+        box-shadow: 0 0 24px rgba($blood, .6);
+    }
+
+    &__card {
+        max-width: 720px;
+        margin: 28px auto 0;
+        padding: 40px;
+        text-align: center;
+        border-radius: 1rem;
+        border: 1px solid rgba($gold, .45);
+        background: rgba($ink, .45);
+        backdrop-filter: blur(8px);
+        box-shadow: $shadow;
+        transition: transform .25s ease;
+
+        &:hover { transform: translateY(-3px); }
+    }
+
+    &__title {
+        margin: 20px 0 8px;
+        font-size: 44px;
+        line-height: 1.15;
+        font-weight: 800;
+
+        em {
+            font-style: normal;
+            color: $gold;
+        }
+    }
+
+    &__subtitle {
+        margin-bottom: 28px;
+        color: $mist-dim;
+        font-size: 18px;
+    }
+
+    // Contador regressivo
+    &__countdown-label {
+        display: block;
+        margin-bottom: 12px;
+        font-size: 13px;
+        letter-spacing: .18em;
+        text-transform: uppercase;
+        color: $mist-dim;
+    }
+
+    &__countdown {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 32px;
+
+        .unit {
+            min-width: 78px;
+            padding: 14px 10px;
+            border-radius: .7rem;
+            background: rgba($ink-2, .7);
+            border: 1px solid rgba($gold, .3);
+
+            b {
+                display: block;
+                font-size: 34px;
+                font-weight: 800;
+                color: $gold-soft;
+                font-variant-numeric: tabular-nums;
+            }
+
+            span {
+                font-size: 11px;
+                letter-spacing: .12em;
+                text-transform: uppercase;
+                color: $mist-dim;
+            }
+        }
+
+        &.is-expired {
+            font-size: 20px;
+            color: $blood;
+            font-weight: 700;
+        }
+    }
+
+    // Cupom de desconto
+    &__coupon {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 28px;
+        padding: 12px 12px 12px 22px;
+        border-radius: .7rem;
+        border: 1px dashed $gold;
+        background: rgba($gold, .08);
+        color: $mist;
+        cursor: pointer;
+        transition: background-color .2s ease;
+
+        &:hover { background: rgba($gold, .16); }
+
+        code {
+            font-family: 'Courier New', monospace;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: .1em;
+            color: $gold-soft;
+        }
+
+        &-action {
+            padding: 6px 14px;
+            border-radius: .5rem;
+            background: rgba($gold, .18);
+            color: $gold-soft;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: .04em;
+            white-space: nowrap;
+        }
+    }
+
+    @media (max-width: $bp-mobile) {
+        padding: 48px 0 64px;
+
+        &__logo   { height: 104px; margin-bottom: 16px; }
+        &__card   { padding: 24px; }
+        &__title  { font-size: 30px; }
+        &__subtitle { font-size: 15px; }
+
+        &__countdown {
+            gap: 8px;
+            .unit {
+                min-width: 0;
+                flex: 1;
+                b { font-size: 24px; }
+            }
+        }
+
+        &__coupon {
+            flex-direction: column;
+            width: 100%;
+            padding: 16px;
+            code { font-size: 18px; }
+        }
+    }
+}

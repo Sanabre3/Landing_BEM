@@ -1,0 +1,70 @@
+@use 'variables' as *;
+
+.offer {
+    position: relative;
+    padding: 80px 0;
+    text-align: center;
+    color: $mist;
+    background:
+        radial-gradient(circle at 50% 0%, rgba($blood, .35) 0%, rgba($blood, 0) 55%),
+        $ink;
+
+    &__title {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        em { font-style: normal; color: $gold; }
+    }
+
+    &__text {
+        max-width: 560px;
+        margin: 0 auto 28px;
+        color: $mist-dim;
+        line-height: 1.7;
+    }
+
+    &__note {
+        margin-top: 18px;
+        font-size: 13px;
+        color: $mist-dim;
+    }
+
+    @media (max-width: $bp-mobile) {
+        padding: 56px 0;
+        &__title { font-size: 24px; }
+    }
+}
+
+// Botão (equivalente ao .button do projeto base, adaptado ao tema)
+.button {
+    display: inline-block;
+    padding: 14px 34px;
+    font-size: 17px;
+    font-weight: 700;
+    border-radius: .7rem;
+    text-align: center;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+
+    &--primary {
+        background: $blood;
+        color: #fff;
+        box-shadow: 0 0 26px rgba($blood, .5);
+
+        &:hover { transform: translateY(-2px); box-shadow: 0 0 34px rgba($blood, .75); }
+    }
+
+    &--gold {
+        background: transparent;
+        color: $gold-soft;
+        border: 1px solid $gold;
+
+        &:hover { background: rgba($gold, .12); }
+    }
+
+    @media (max-width: $bp-mobile) {
+        display: block;
+        width: 100%;
+        font-size: 15px;
+    }
+}

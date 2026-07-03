@@ -1,0 +1,38 @@
+// NIOH 2 — Especial de Aniversário | folha principal
+// Arquitetura em partials + BEM, seguindo o padrão do projeto base.
+@use 'variables' as *;
+@use 'hero';
+@use 'features';
+@use 'editions';
+@use 'offer';
+@use 'footer';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, 'Segoe UI', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+// overflow-x nos dois: as animações AOS (fade-left/right) deslocam elementos
+// 100px na horizontal no estado inicial; sem clipar o html, ele rola lateralmente.
+html, body { overflow-x: hidden; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: $ink;
+    color: $mist;
+}
+
+.container {
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    @media (max-width: $bp-tablet) { max-width: 92%; }
+    @media (max-width: $bp-mobile) { max-width: 100%; }
+}
